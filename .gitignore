@@ -1,0 +1,17 @@
+# Environments
+.env
+.envrc
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.idea
+
+# Python cache
+__pycache__/
+*.py[codz]
+
+# macOS
+.DS_Store
